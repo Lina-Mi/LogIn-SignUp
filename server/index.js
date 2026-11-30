@@ -54,7 +54,6 @@ app.post("/api/login", async (req, res) => {
 
 app.get("/api/requests", auth, async (req, res) => {
   try {
-    // Получаем все заявки, сортируем: новые сверху
     const requests = await Request.find().sort({ createdAt: -1 });
     res.json(requests);
   } catch (error) {
@@ -62,7 +61,6 @@ app.get("/api/requests", auth, async (req, res) => {
   }
 });
 
-// 4. СОЗДАНИЕ ОПЕРАТОРА (одноразовый роут, чтобы завести себя в базу)
 app.post("/api/register-operator", async (req, res) => {
   try {
     const { email, password } = req.body;
