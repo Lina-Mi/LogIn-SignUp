@@ -1,8 +1,8 @@
 /* eslint-disable no-undef */
-const User = require("./models/user");
+const User = require("../models/user");
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
-const { JWT_SECRET } = require("../constants");
+const JWT_SECRET = process.env.JWT_SECRET;
 
 async function addUser(email, password) {
   const passwordHash = await bcrypt.hash(password, 10);

@@ -1,9 +1,9 @@
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { yupResolver } from '@hookform/resolvers/yup';
-import { requestSchema } from './utils';
-import { sendRequest } from '../api/requestsApi';
-import { Button, FormContainer, Header, InputField  } from '../components';
+import { requestSchema } from '../utils';
+import { sendRequest } from '../../api/requestsApi';
+import { Button, FormContainer, Header, InputField  } from '../../components';
 import styles from './FormPage.module.css';
 
 export const FormPage = () => {
@@ -40,7 +40,7 @@ export const FormPage = () => {
     };
 
 	return (
-		<div >
+		<div>
             <Header title="Запись к врачу" />
             <FormContainer>
 			<form onSubmit={handleSubmit(sendFormData)}>

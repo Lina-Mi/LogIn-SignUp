@@ -1,4 +1,4 @@
-export const loginUser = (email, password) => {
+export const sendLogin = (email, password) => {
   return fetch("http://localhost:5000/api/login", {
     method: "POST",
     headers: {

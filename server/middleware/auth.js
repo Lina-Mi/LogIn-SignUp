@@ -1,7 +1,7 @@
 /* eslint-disable no-unused-vars */
 /* eslint-disable no-undef */
 const jwt = require("jsonwebtoken");
-const { JWT_SECRET } = require("../constants");
+const JWT_SECRET = process.env.JWT_SECRET;
 
 function auth(req, res, next) {
   const authHeader = req.headers.authorization;

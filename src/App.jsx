@@ -1,7 +1,7 @@
 import { Routes, Route } from "react-router-dom";
-import { FormPage } from "./pages/FormPage";
-import { LoginPage } from "./pages/LoginPage";
-import { TableRequestsPage } from "./pages/TableRequestsPage";
+import { FormPage } from "./pages/FormPage/FormPage";
+import { LoginPage } from "./pages/LoginPage/LoginPage";
+import { TableRequestsPage } from "./pages/TableRequestsPage/TableRequestsPage";
 import './App.css';
 
 export const App = () => {
