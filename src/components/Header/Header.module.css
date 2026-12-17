@@ -1,0 +1,9 @@
+.title {
+  align-self: center;
+  color: #000000;
+  font-family: "Inter", sans-serif;
+  font-size: 48px;
+  font-weight: 500;
+  margin: 0 0 40px 0;
+  text-align: center;
+}
